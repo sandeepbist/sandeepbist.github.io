@@ -1,0 +1,67 @@
+name: Publish signed TV updates
+on:
+  workflow_dispatch:
+    inputs:
+      verify_migration:
+        description: Include a temporary copy at /verify-tv while switching sites
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tv-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verify each signed APK against its release manifest
+        env:
+          VERIFY_MIGRATION: ${{ inputs.verify_migration }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p site/ATV
+          cp ATV/index.html site/ATV/
+          for path in sanflix.apk gift/gift.apk bangla/bangla.apk; do
+            case "$path" in
+              sanflix.apk) channel=original ;;
+              gift/*) channel=gift ;;
+              bangla/*) channel=bangla ;;
+            esac
+            apk="ATV/updates/$path"
+            directory=$(dirname "$apk")
+            manifest="$directory/update.json"
+            jq -e --arg channel "$channel" --arg url "https://sandeepbist.github.io/$apk" '
+              .channel == $channel and .apkUrl == $url and
+              (.versionName | test("^[0-9]+([.][0-9]+)+$")) and
+              (.sha256 | test("^[0-9a-f]{64}$")) and (.versionCode > 0)
+            ' "$manifest" >/dev/null
+            mkdir -p "site/$directory"
+            cp "$manifest" "site/$manifest"
+            tag="$channel-v$(jq -r .versionName "$manifest")"
+            curl -fsSL --retry 3 --max-time 150 --proto '=https' \
+              "https://github.com/$GITHUB_REPOSITORY/releases/download/$tag/${path##*/}" -o "site/$apk"
+            jq -r .sha256 "$manifest" > "site/$apk.sha256"
+            echo "$(cat "site/$apk.sha256")  site/$apk" | sha256sum --check
+          done
+          if [[ "$VERIFY_MIGRATION" == true ]]; then cp -R site/ATV site/verify-tv; fi
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+        with:
+          path: site
+          retention-days: 1
+      - id: deploy
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
