@@ -1,0 +1,12 @@
+{
+  "channel": "original",
+  "versionCode": 1797200484,
+  "versionName": "1.0.125",
+  "minimumSdk": 24,
+  "title": "Sanflix 1.0.125",
+  "changelog": "Home now rotates featured titles automatically and keeps the artwork steady while you browse. Select View to see details. Movie controls expand on focus. This update also refreshes the sidebar, title artwork and player controls.",
+  "sha256": "e4700706930cb6148238886cc9d7c590ca6d87e4832486ded16be48648992699",
+  "mandatory": false,
+  "apkUrl": "https://sandeepbist.github.io/ATV/updates/sanflix.apk",
+  "publishedAt": "2026-12-13T22:44:03.125999+00:00"
+}

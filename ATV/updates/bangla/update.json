@@ -1,0 +1,12 @@
+{
+  "channel": "bangla",
+  "versionCode": 1797023917,
+  "versionName": "1.0.121",
+  "title": "SANFLIX 1.0.121 Playback recovery",
+  "changelog": "FibWatch handles verified CDN changes automatically. CinemaOS renews expiring playback links and improves startup fallback. ApneTV retries transient connection failures. Subtitle timing checks use the updated Oracle service.",
+  "apkUrl": "https://sandeepbist.github.io/ATV/updates/bangla/bangla.apk",
+  "sha256": "c737f802497a2b1a2f2ef8b8ba603e9780b1e44ddd61011b767d8ca2216e20fa",
+  "mandatory": false,
+  "publishedAt": "2026-12-11T21:44:17.511805+00:00",
+  "minimumSdk": 24
+}
