@@ -7,6 +7,6 @@
   "changelog": "Home now rotates featured titles automatically and keeps the artwork steady while you browse. Select View to see details. Movie controls expand on focus. This update also refreshes the sidebar, title artwork and player controls.",
   "sha256": "e4700706930cb6148238886cc9d7c590ca6d87e4832486ded16be48648992699",
   "mandatory": false,
-  "apkUrl": "https://sandeepbist.github.io/ATV/updates/sanflix.apk",
+  "apkUrl": "https://sandeepbist.github.io/ATV/updates/sanflix.apk?version=1797200484",
   "publishedAt": "2026-12-13T22:44:03.125999+00:00"
 }

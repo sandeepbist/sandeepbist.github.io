@@ -46,7 +46,8 @@ jobs:
             directory=$(dirname "$apk")
             manifest="$directory/update.json"
             jq -e --arg channel "$channel" --arg url "https://sandeepbist.github.io/$apk" '
-              .channel == $channel and .apkUrl == $url and
+              .channel == $channel and
+              (.apkUrl == $url or .apkUrl == ($url + "?version=" + (.versionCode | tostring))) and
               (.versionName | test("^[0-9]+([.][0-9]+)+$")) and
               (.sha256 | test("^[0-9a-f]{64}$")) and (.versionCode > 0)
             ' "$manifest" >/dev/null
