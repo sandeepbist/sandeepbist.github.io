@@ -1,12 +1,12 @@
 {
   "channel": "gift",
-  "versionCode": 1797023917,
-  "versionName": "1.0.121",
-  "title": "SANFLIX 1.0.121 Playback recovery",
-  "changelog": "FibWatch handles verified CDN changes automatically. CinemaOS renews expiring playback links and improves startup fallback. ApneTV retries transient connection failures. Subtitle timing checks use the updated Oracle service.",
-  "apkUrl": "https://sandeepbist.github.io/ATV/updates/gift/gift.apk",
-  "sha256": "2eacfa81520ad80f47c93de42401a28b33bb12c20a0e42578ecbaffd1da50c3d",
+  "versionCode": 1797206718,
+  "versionName": "1.0.127",
+  "minimumSdk": 24,
+  "title": "Lumi\u00e8re 1.0.127",
+  "changelog": "Sync now can read more MKV audio tracks, including Dolby Digital Plus. If a speech check fails, you\u2019ll see why and keep your existing timing. ApneTV shows artwork and clearer episode titles. Home rotates every five seconds. Landscape, Zeus, Watch Party and profiles are updated.",
+  "sha256": "8c46afd5e66c15d587fae7ca85844489ec23f230d35c95396d002c8d33f5ff09",
   "mandatory": false,
-  "publishedAt": "2026-12-11T21:44:17.420833+00:00",
-  "minimumSdk": 24
+  "apkUrl": "https://sandeepbist.github.io/ATV/updates/gift/gift.apk?version=1797206718",
+  "publishedAt": "2026-12-14T04:05:44.160690+00:00"
 }

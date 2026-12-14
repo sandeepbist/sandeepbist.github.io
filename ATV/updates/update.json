@@ -1,12 +1,12 @@
 {
   "channel": "original",
-  "versionCode": 1797204517,
-  "versionName": "1.0.126",
+  "versionCode": 1797206718,
+  "versionName": "1.0.127",
   "minimumSdk": 24,
-  "title": "Sanflix 1.0.126",
-  "changelog": "Sanflix now opens in landscape with auto-rotate off. Home rotates featured artwork every five seconds while idle. Artwork lights the sidebar and rails. ApneTV shows the poster while the episode loads. Zeus now shows one Play action with server choice inside the player. Watch Party, profiles, Settings and episode selection have new layouts and focus effects.",
-  "sha256": "0fc256e6dfc7bb17c045bee9ff49789a11c77b9b2503bae2e39cb839d958c821",
+  "title": "Sanflix 1.0.127",
+  "changelog": "Sync now can read more MKV audio tracks, including Dolby Digital Plus. If a speech check fails, you\u2019ll see why and keep your existing timing. ApneTV shows artwork and clearer episode titles. Home rotates every five seconds. Landscape, Zeus, Watch Party and profiles are updated.",
+  "sha256": "9b83959f61884b3e75ca5d8b963f03b2cc3aabfa7e2d06acc39f0c688c20ed1e",
   "mandatory": false,
-  "apkUrl": "https://sandeepbist.github.io/ATV/updates/sanflix.apk?version=1797204517",
-  "publishedAt": "2026-12-13T23:42:00.053322+00:00"
+  "apkUrl": "https://sandeepbist.github.io/ATV/updates/sanflix.apk?version=1797206718",
+  "publishedAt": "2026-12-14T04:05:35.492645+00:00"
 }
