@@ -1,12 +1,12 @@
 {
   "channel": "original",
-  "versionCode": 1797206718,
-  "versionName": "1.0.127",
+  "versionCode": 1797867711,
+  "versionName": "1.0.128",
   "minimumSdk": 24,
-  "title": "Sanflix 1.0.127",
-  "changelog": "Sync now can read more MKV audio tracks, including Dolby Digital Plus. If a speech check fails, you\u2019ll see why and keep your existing timing. ApneTV shows artwork and clearer episode titles. Home rotates every five seconds. Landscape, Zeus, Watch Party and profiles are updated.",
-  "sha256": "9b83959f61884b3e75ca5d8b963f03b2cc3aabfa7e2d06acc39f0c688c20ed1e",
+  "title": "Sanflix 1.0.128",
+  "changelog": "- Expanded Dolby Vision, HDR and SDR compatibility on supported Android TV devices.\n- Improved playback buffering and cleanup when changing servers, with bounded handling of provider errors.\n- Improved Subtitle Sync Now on slow HLS streams.\n- Updated movie, TV and sports source discovery and fixed StreamFree event playback paths.",
+  "sha256": "013b28b98ba195e64875d68e8b25f8ad790a833181b1c7811a8182c302c262c4",
   "mandatory": false,
-  "apkUrl": "https://sandeepbist.github.io/ATV/updates/sanflix.apk?version=1797206718",
-  "publishedAt": "2026-12-14T04:05:35.492645+00:00"
+  "apkUrl": "https://sandeepbist.github.io/ATV/updates/sanflix.apk?version=1797867711",
+  "publishedAt": "2026-12-21T15:59:11.428374+00:00"
 }
