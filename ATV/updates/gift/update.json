@@ -1,12 +1,12 @@
 {
   "channel": "gift",
-  "versionCode": 1797867711,
-  "versionName": "1.0.128",
+  "versionCode": 1798377676,
+  "versionName": "1.0.129",
   "minimumSdk": 24,
-  "title": "Lumi\u00e8re 1.0.128",
-  "changelog": "- Expanded Dolby Vision, HDR and SDR compatibility on supported Android TV devices.\n- Improved playback buffering and cleanup when changing servers, with bounded handling of provider errors.\n- Improved Subtitle Sync Now on slow HLS streams.\n- Updated movie, TV and sports source discovery and fixed StreamFree event playback paths.",
-  "sha256": "86eb72cad8f19471d5cb49ab9dfd0da9d270b01d67e0f93bc161e612daee9b1b",
+  "title": "Lumi\u00e8re 1.0.129",
+  "changelog": "- Choose a fixed video quality from the available options.\n- Improved recovery when streams stall or reconnect.\n- Updated source discovery and direct FlixHQ playback.\n- Improved MKV seeking and fixed a TrueHD audio crash on some 32-bit TVs.",
+  "sha256": "75a3cbf03f7ee9c1aacb4a94273076c4de6228bd93e5c485d3305705d0e368da",
   "mandatory": false,
-  "apkUrl": "https://sandeepbist.github.io/ATV/updates/gift/gift.apk?version=1797867711",
-  "publishedAt": "2026-12-21T16:04:20.771868+00:00"
+  "apkUrl": "https://sandeepbist.github.io/ATV/updates/gift/gift.apk?version=1798377676",
+  "publishedAt": "2026-12-27T13:36:02.742247+00:00"
 }

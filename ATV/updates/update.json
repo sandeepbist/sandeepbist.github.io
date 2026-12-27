@@ -1,12 +1,12 @@
 {
   "channel": "original",
-  "versionCode": 1797867711,
-  "versionName": "1.0.128",
+  "versionCode": 1798377676,
+  "versionName": "1.0.129",
   "minimumSdk": 24,
-  "title": "Sanflix 1.0.128",
-  "changelog": "- Expanded Dolby Vision, HDR and SDR compatibility on supported Android TV devices.\n- Improved playback buffering and cleanup when changing servers, with bounded handling of provider errors.\n- Improved Subtitle Sync Now on slow HLS streams.\n- Updated movie, TV and sports source discovery and fixed StreamFree event playback paths.",
-  "sha256": "013b28b98ba195e64875d68e8b25f8ad790a833181b1c7811a8182c302c262c4",
+  "title": "Sanflix 1.0.129",
+  "changelog": "- Choose a fixed video quality from the available options.\n- Improved recovery when streams stall or reconnect.\n- Updated source discovery and direct FlixHQ playback.\n- Improved MKV seeking and fixed a TrueHD audio crash on some 32-bit TVs.",
+  "sha256": "c530d247c47ea682b698d91d3979a65f86f43c1dcd6a5d2ea75707f7a2dd5c7a",
   "mandatory": false,
-  "apkUrl": "https://sandeepbist.github.io/ATV/updates/sanflix.apk?version=1797867711",
-  "publishedAt": "2026-12-21T15:59:11.428374+00:00"
+  "apkUrl": "https://sandeepbist.github.io/ATV/updates/sanflix.apk?version=1798377676",
+  "publishedAt": "2026-12-27T13:35:59.337882+00:00"
 }
