@@ -1,12 +1,12 @@
 {
   "channel": "gift",
-  "versionCode": 1798377676,
-  "versionName": "1.0.129",
+  "versionCode": 1798582739,
+  "versionName": "1.0.130",
   "minimumSdk": 24,
-  "title": "Lumi\u00e8re 1.0.129",
-  "changelog": "- Choose a fixed video quality from the available options.\n- Improved recovery when streams stall or reconnect.\n- Updated source discovery and direct FlixHQ playback.\n- Improved MKV seeking and fixed a TrueHD audio crash on some 32-bit TVs.",
-  "sha256": "75a3cbf03f7ee9c1aacb4a94273076c4de6228bd93e5c485d3305705d0e368da",
+  "title": "Lumi\u00e8re 1.0.130",
+  "changelog": "Improved playback startup and recovery when a stream slows down. Automatic selection now checks more verified alternatives before opening a stream. Provider requests respect shared rate limits and retry delays.\n\nSecure DNS for Zeus is on by default for supported discovery hosts. Existing choices are preserved. You can change it under Settings / Playback.\n\nThe startup update prompt now keeps remote focus on its primary action.\n\nStream availability varies by title and provider. Some 111477 listings returned no playable sources during testing.",
+  "sha256": "fe183864aede3f40e9c45a9d365f1cbcf2cd083ff50f877a3aa35b8e0279eaf1",
   "mandatory": false,
-  "apkUrl": "https://sandeepbist.github.io/ATV/updates/gift/gift.apk?version=1798377676",
-  "publishedAt": "2026-12-27T13:36:02.742247+00:00"
+  "apkUrl": "https://sandeepbist.github.io/ATV/updates/gift/gift.apk?version=1798582739",
+  "publishedAt": "2026-12-29T22:37:09.867076+00:00"
 }

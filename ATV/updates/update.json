@@ -1,12 +1,12 @@
 {
   "channel": "original",
-  "versionCode": 1798377676,
-  "versionName": "1.0.129",
+  "versionCode": 1798582739,
+  "versionName": "1.0.130",
   "minimumSdk": 24,
-  "title": "Sanflix 1.0.129",
-  "changelog": "- Choose a fixed video quality from the available options.\n- Improved recovery when streams stall or reconnect.\n- Updated source discovery and direct FlixHQ playback.\n- Improved MKV seeking and fixed a TrueHD audio crash on some 32-bit TVs.",
-  "sha256": "c530d247c47ea682b698d91d3979a65f86f43c1dcd6a5d2ea75707f7a2dd5c7a",
+  "title": "Sanflix 1.0.130",
+  "changelog": "Improved playback startup and recovery when a stream slows down. Automatic selection now checks more verified alternatives before opening a stream. Provider requests respect shared rate limits and retry delays.\n\nSecure DNS for Zeus is on by default for supported discovery hosts. Existing choices are preserved. You can change it under Settings / Playback.\n\nThe startup update prompt now keeps remote focus on its primary action.\n\nStream availability varies by title and provider. Some 111477 listings returned no playable sources during testing.",
+  "sha256": "29cb2dd48bc4dd5d0e4ca95f7c391f44d1fc850b34f9725e3b6b29ca2bc21fb0",
   "mandatory": false,
-  "apkUrl": "https://sandeepbist.github.io/ATV/updates/sanflix.apk?version=1798377676",
-  "publishedAt": "2026-12-27T13:35:59.337882+00:00"
+  "apkUrl": "https://sandeepbist.github.io/ATV/updates/sanflix.apk?version=1798582739",
+  "publishedAt": "2026-12-29T22:37:07.950295+00:00"
 }
