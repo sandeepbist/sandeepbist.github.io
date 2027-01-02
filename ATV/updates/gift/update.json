@@ -1,12 +1,12 @@
 {
   "channel": "gift",
-  "versionCode": 1798582739,
-  "versionName": "1.0.130",
+  "versionCode": 1798900921,
+  "versionName": "1.0.131",
   "minimumSdk": 24,
-  "title": "Lumi\u00e8re 1.0.130",
-  "changelog": "Improved playback startup and recovery when a stream slows down. Automatic selection now checks more verified alternatives before opening a stream. Provider requests respect shared rate limits and retry delays.\n\nSecure DNS for Zeus is on by default for supported discovery hosts. Existing choices are preserved. You can change it under Settings / Playback.\n\nThe startup update prompt now keeps remote focus on its primary action.\n\nStream availability varies by title and provider. Some 111477 listings returned no playable sources during testing.",
-  "sha256": "fe183864aede3f40e9c45a9d365f1cbcf2cd083ff50f877a3aa35b8e0279eaf1",
+  "title": "Lumi\u00e8re 1.0.131",
+  "changelog": "Astra now offers \u201cVerify with FlixHQ\u201d when the provider needs your input. Press Back to cancel. Play appears once the app verifies the stream.\n\nFixed a 4Movies lookup issue. Improved playback recovery and seeking while preserving your selected quality. Availability still depends on the title and provider.\n\nZeus can play Torrentio selections inside the app. Torrent playback connects directly to peers who can see your IP address.",
+  "sha256": "f7cf7f0e61c6f40469f36b6dd844574c308d51c898ebe941692527ebac0ea7ae",
   "mandatory": false,
-  "apkUrl": "https://sandeepbist.github.io/ATV/updates/gift/gift.apk?version=1798582739",
-  "publishedAt": "2026-12-29T22:37:09.867076+00:00"
+  "apkUrl": "https://sandeepbist.github.io/ATV/updates/gift/gift.apk?version=1798900921",
+  "publishedAt": "2027-01-02T15:20:46.688859+00:00"
 }
